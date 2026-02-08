@@ -1,0 +1,9 @@
+build/
+*.o
+*.a
+*.so
+benchmark
+valgrind_stress_test
+*.out
+.vscode/
+.idea/
